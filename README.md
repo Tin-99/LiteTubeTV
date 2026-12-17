@@ -15,14 +15,14 @@ Usa el motor `WebView` del sistema **sin cursor de mouse virtual**, con navegaci
   * `▲` — Activar controles web del reproductor (para tocar *Saltar anuncio*, subtítulos o calidad; presiona `▼` para volver a los atajos rápidos).
   * `Atrás` — Salir de pantalla completa.
 
-## Cómo compilar y descargar el APK directo en tu Android TV
+## Cómo descargar e instalar en tu Android TV
 
-1. Crea un repositorio nuevo en tu cuenta de **GitHub** (por ejemplo `LiteTubeTV`).
-2. Sube todos los archivos de esta carpeta a la rama `main`.
-3. Ve a la pestaña **Actions** en GitHub y espera ~2–3 minutos a que termine el workflow **Build Android TV APK** (marca verde).
-4. En tu **Android TV**, abre la app **Downloader** (o un navegador) y entra a:
+1. En tu **Android TV**, abre la app **Downloader** (o un navegador web).
+2. Entra directamente al enlace de descarga de la última versión:
    * `https://github.com/Tin-99/LiteTubeTV/releases/latest/download/LiteTubeTV.apk`
-5. Descarga e instala `LiteTubeTV.apk` (habilitando instalar aplicaciones de fuentes desconocidas para esa app si Android TV te lo pide).
+   *(También puedes entrar a la sección **Releases** de este repositorio y descargar `LiteTubeTV.apk`).*
+3. Abre el archivo descargado para instalar la app (si Android TV te lo pide, habilita el permiso de **Instalar aplicaciones desconocidas** para Downloader o tu navegador).
+4. ¡Listo! Busca **LiteTube Vale Tv** en la pantalla principal o en tus aplicaciones instaladas.
 
 ---
 
