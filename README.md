@@ -1,4 +1,4 @@
-# LiteTube TV
+# LiteTube Vale Tv
 
 Cliente liviano de YouTube para **Android TV (Android 10 / API 26+, optimizado para 1 GB de RAM)**.
 Usa el motor `WebView` del sistema **sin cursor de mouse virtual**, con navegación por foco con las flechas del control remoto y atajos para reproducir/pausar y adelantar/retroceder.
@@ -23,3 +23,7 @@ Usa el motor `WebView` del sistema **sin cursor de mouse virtual**, con navegaci
 4. En tu **Android TV**, abre la app **Downloader** (o un navegador) y entra a:
    * `https://github.com/Tin-99/LiteTubeTV/releases/latest/download/LiteTubeTV.apk`
 5. Descarga e instala `LiteTubeTV.apk` (habilitando instalar aplicaciones de fuentes desconocidas para esa app si Android TV te lo pide).
+
+---
+
+*Creado exclusivamente para Vale.*
