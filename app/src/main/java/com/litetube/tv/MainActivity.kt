@@ -407,10 +407,10 @@ class MainActivity : Activity() {
             "📺 Pantalla completa",
             "🔄 Recargar página",
             "🧹 Liberar memoria (caché)",
-            "❌ Salir de LiteTube TV"
+            "❌ Salir de LiteTube Vale Tv"
         )
         AlertDialog.Builder(this)
-            .setTitle("LiteTube TV")
+            .setTitle("LiteTube Vale Tv")
             .setItems(options) { _, which ->
                 when (which) {
                     0 -> webView.loadUrl(HOME_URL)
